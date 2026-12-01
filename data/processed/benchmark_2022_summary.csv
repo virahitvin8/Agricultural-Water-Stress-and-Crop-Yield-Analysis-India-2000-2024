@@ -1,0 +1,11 @@
+country_name,yield_kg_ha,fert_kg_ha,yield_per_kg_fert,agri_water_pct,water_stress_pct
+United States,8066.0,127.8,63.11,39.7,28.2
+"Egypt, Arab Rep.",7078.0,572.9,12.35,79.2,141.2
+China,6386.0,397.2,16.08,62.1,41.5
+Viet Nam,5904.0,418.4,14.11,94.8,18.1
+Indonesia,5393.0,311.1,17.34,85.2,29.7
+Bangladesh,5090.0,384.9,13.22,87.8,5.7
+Brazil,4908.0,363.0,13.52,60.8,1.5
+India,3564.0,193.5,18.42,90.4,66.5
+Pakistan,3463.0,146.9,23.57,94.0,110.0
+Thailand,3087.0,229.4,13.46,90.4,23.0

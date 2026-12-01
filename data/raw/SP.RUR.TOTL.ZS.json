@@ -1,0 +1,4002 @@
+[
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2024",
+    "value": 67.3216803676693,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2023",
+    "value": 67.8421534963166,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2022",
+    "value": 68.326265273766,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2021",
+    "value": 68.6007843113939,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2020",
+    "value": 68.8831072678476,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2019",
+    "value": 69.1771603656988,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2018",
+    "value": 69.4824343990041,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2017",
+    "value": 69.7984201618201,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2016",
+    "value": 70.1246084482035,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2015",
+    "value": 70.4604900522108,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2014",
+    "value": 70.8055557678987,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2013",
+    "value": 71.1592963893237,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2012",
+    "value": 71.5212027105424,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2011",
+    "value": 71.8899837287573,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2010",
+    "value": 72.2745627411304,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2009",
+    "value": 72.6888750942588,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2008",
+    "value": 73.12793958632,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2007",
+    "value": 73.584696220689,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2006",
+    "value": 74.0520850007404,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2005",
+    "value": 74.5230459298491,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2004",
+    "value": 74.9905190113899,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2003",
+    "value": 75.4474442487375,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2002",
+    "value": 75.8867616452668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2001",
+    "value": 76.3000785231377,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2000",
+    "value": 76.6854885024756,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2024",
+    "value": 12.1041450466854,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2023",
+    "value": 12.3840289764237,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2022",
+    "value": 12.650443756119,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2021",
+    "value": 12.8639218284561,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2020",
+    "value": 13.0887813496996,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2019",
+    "value": 13.3202008915704,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2018",
+    "value": 13.5579280054928,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2017",
+    "value": 13.8017102428909,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2016",
+    "value": 14.0512951551892,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2015",
+    "value": 14.3064302938119,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2014",
+    "value": 14.5668632101832,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2013",
+    "value": 14.8323414557274,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2012",
+    "value": 15.1026125818688,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2011",
+    "value": 15.3774241400317,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2010",
+    "value": 15.656153963692,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2009",
+    "value": 15.9301619666349,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2008",
+    "value": 16.1963949442816,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2007",
+    "value": 16.4617428707351,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2006",
+    "value": 16.7327898635561,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2005",
+    "value": 17.0161200403055,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2004",
+    "value": 17.3183175185441,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2003",
+    "value": 17.6459664158329,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2002",
+    "value": 18.0056508497327,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2001",
+    "value": 18.4039549378043,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2000",
+    "value": 18.8515634576194,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2024",
+    "value": 34.1053019001675,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2023",
+    "value": 34.4698551964477,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2022",
+    "value": 34.7823638916016,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2021",
+    "value": 35.278923034668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2020",
+    "value": 36.4765769733742,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2019",
+    "value": 37.2900848388672,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2018",
+    "value": 38.4998016357422,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2017",
+    "value": 39.7597312927246,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2016",
+    "value": 41.1600761413574,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2015",
+    "value": 42.6702156066895,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2014",
+    "value": 44.2497444152832,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2013",
+    "value": 45.5099983215332,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2012",
+    "value": 46.8996887207031,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2011",
+    "value": 48.1699714660645,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2010",
+    "value": 50.7659729371959,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2009",
+    "value": 51.6582946777344,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2008",
+    "value": 53.0104942321777,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2007",
+    "value": 54.1107559204102,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2006",
+    "value": 55.6569900512695,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2005",
+    "value": 57.0100021362305,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2004",
+    "value": 58.2399864196777,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2003",
+    "value": 59.4697685241699,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2002",
+    "value": 60.9102172851562,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2001",
+    "value": 62.3402557373047,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2000",
+    "value": 63.5679765337701,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2024",
+    "value": 57.1995636061596,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2023",
+    "value": 57.2901884958081,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2022",
+    "value": 57.3674870991968,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2021",
+    "value": 57.4313937378532,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2020",
+    "value": 57.4818465369326,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2019",
+    "value": 57.5187972667352,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2018",
+    "value": 57.5422822550031,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2017",
+    "value": 57.5513991312821,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2016",
+    "value": 57.4789282733775,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2015",
+    "value": 57.3943685910952,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2014",
+    "value": 57.3174477715592,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2013",
+    "value": 57.2485722811249,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2012",
+    "value": 57.1881485861475,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2011",
+    "value": 57.1365831529823,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2010",
+    "value": 57.0942824479846,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2009",
+    "value": 57.0616529375096,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2008",
+    "value": 57.0391010879127,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2007",
+    "value": 57.0270333655491,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2006",
+    "value": 57.0270008319896,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2005",
+    "value": 57.0430728590512,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2004",
+    "value": 57.0744406639524,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2003",
+    "value": 57.1165314466208,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2002",
+    "value": 57.1652370516083,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2001",
+    "value": 57.2164493234667,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2000",
+    "value": 57.2660601067481,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2024",
+    "value": 41.2490364612003,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2023",
+    "value": 41.8820646602122,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2022",
+    "value": 42.5065295773401,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2021",
+    "value": 43.1238297535973,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2020",
+    "value": 43.7214712351232,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2019",
+    "value": 44.2617950439453,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2018",
+    "value": 44.9043159484863,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2017",
+    "value": 45.5458984375,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2016",
+    "value": 46.187442779541,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2015",
+    "value": 46.8279228210449,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2014",
+    "value": 47.4997863769531,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2013",
+    "value": 48.1692504882812,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2012",
+    "value": 48.8406066894531,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2011",
+    "value": 49.5169982910156,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2010",
+    "value": 50.1478624851112,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2009",
+    "value": 50.83224201867,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2008",
+    "value": 51.5355263967971,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2007",
+    "value": 52.2567006414504,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2006",
+    "value": 52.9982411307543,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2005",
+    "value": 53.7626242428331,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2004",
+    "value": 54.5523263558112,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2003",
+    "value": 55.3698238478128,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2002",
+    "value": 56.2175930969624,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2001",
+    "value": 57.0981104813843,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2000",
+    "value": 58.0138459399344,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2024",
+    "value": 64.6211027631611,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2023",
+    "value": 64.9323081575814,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2022",
+    "value": 65.2444326005794,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2021",
+    "value": 65.5574482818696,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2020",
+    "value": 65.8713273911667,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2019",
+    "value": 66.1860421181853,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2018",
+    "value": 66.5015646526402,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2017",
+    "value": 66.8178671842461,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2016",
+    "value": 67.1349219027177,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2015",
+    "value": 67.4527009977701,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2014",
+    "value": 67.7711766591179,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2013",
+    "value": 68.0903210764763,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2012",
+    "value": 68.4101064395601,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2011",
+    "value": 68.7253497146691,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2010",
+    "value": 69.0957809189906,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2009",
+    "value": 69.4814685976737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2008",
+    "value": 69.8561514078185,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2007",
+    "value": 70.2189573151316,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2006",
+    "value": 70.5690142853196,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2005",
+    "value": 70.9054502840893,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2004",
+    "value": 71.2273932771472,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2003",
+    "value": 71.5339712302,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2002",
+    "value": 71.8243121089544,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2001",
+    "value": 72.0971347903364,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2000",
+    "value": 72.3529592487477,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2024",
+    "value": 60.8265631639095,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2023",
+    "value": 61.1808138127209,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2022",
+    "value": 61.6259560239184,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2021",
+    "value": 62.0666604485827,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2020",
+    "value": 62.4919807051901,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2019",
+    "value": 62.8908368264231,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2018",
+    "value": 63.2521488449641,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2017",
+    "value": 63.5648451776601,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2016",
+    "value": 63.8402815099667,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2015",
+    "value": 64.0982674284658,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2014",
+    "value": 64.3404450240872,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2013",
+    "value": 64.5684647505634,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2012",
+    "value": 64.7839770616269,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2011",
+    "value": 64.9886324110103,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2010",
+    "value": 65.1840812524461,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2009",
+    "value": 65.3719740396669,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2008",
+    "value": 65.5539612264052,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2007",
+    "value": 65.7316932663935,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2006",
+    "value": 65.9068206133644,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2005",
+    "value": 66.0809937210505,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2004",
+    "value": 66.2558630431842,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2003",
+    "value": 66.4330790334981,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2002",
+    "value": 66.6142921457248,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2001",
+    "value": 66.8011528335968,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2000",
+    "value": 66.9953115508465,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2024",
+    "value": 38.1310661608679,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2023",
+    "value": 39.0658073425293,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2022",
+    "value": 40.257625579834,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2021",
+    "value": 41.4912223815918,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2020",
+    "value": 42.7641220092773,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2019",
+    "value": 44.0733833312988,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2018",
+    "value": 45.4156265258789,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2017",
+    "value": 50.7688026428223,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2016",
+    "value": 52.1198904448753,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2015",
+    "value": 53.0478956223829,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2014",
+    "value": 53.6861200532103,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2013",
+    "value": 54.1678656152227,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2012",
+    "value": 54.626434186285,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2011",
+    "value": 55.1951276442626,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2010",
+    "value": 55.9981263377504,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2009",
+    "value": 57.0008688799578,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2008",
+    "value": 58.1045492569525,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2007",
+    "value": 59.2963121302179,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2006",
+    "value": 60.5575962985418,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2005",
+    "value": 61.8698405607119,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2004",
+    "value": 63.214483715516,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2003",
+    "value": 64.5729645617421,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2002",
+    "value": 65.9267218981778,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2001",
+    "value": 67.2571945236111,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2000",
+    "value": 68.5373787347795,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2024",
+    "value": 19.8752201952816,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2023",
+    "value": 19.928438880822,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2022",
+    "value": 19.9675021760293,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2021",
+    "value": 19.9925234859728,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2020",
+    "value": 20.002548237452,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2019",
+    "value": 19.8695206646406,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2018",
+    "value": 19.7195432012623,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2017",
+    "value": 19.5981321607109,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2016",
+    "value": 19.5023354675869,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2015",
+    "value": 19.4292010464909,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2014",
+    "value": 19.3757768220234,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2013",
+    "value": 19.339110718785,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2012",
+    "value": 19.3162506613762,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2011",
+    "value": 19.3042445743976,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2010",
+    "value": 19.3002255326634,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2009",
+    "value": 19.3149621649501,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2008",
+    "value": 19.3780317103394,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2007",
+    "value": 19.4846827127984,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2006",
+    "value": 19.6286933563841,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2005",
+    "value": 19.8038418251536,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2004",
+    "value": 20.0039063031637,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2003",
+    "value": 20.2226649744716,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2002",
+    "value": 20.4538960231343,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2001",
+    "value": 20.6913776332088,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2000",
+    "value": 20.9259102138673,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2024",
+    "value": 61.5099296569824,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2023",
+    "value": 61.8701095581055,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2022",
+    "value": 62.4521484375,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2021",
+    "value": 63.3459343573397,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2020",
+    "value": 64.4293323700258,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2019",
+    "value": 65.3760865000489,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2018",
+    "value": 66.0589772178588,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2017",
+    "value": 66.6374036996258,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2016",
+    "value": 67.1523810714864,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2015",
+    "value": 67.6189054634321,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2014",
+    "value": 68.0519730054546,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2013",
+    "value": 68.4665798275457,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2012",
+    "value": 68.8777220596971,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2011",
+    "value": 69.3003958319004,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2010",
+    "value": 69.7495972741474,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2009",
+    "value": 70.2418652644325,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2008",
+    "value": 70.7801669871307,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2007",
+    "value": 71.3543629490901,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2006",
+    "value": 71.9541709441578,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2005",
+    "value": 72.5714101812298,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2004",
+    "value": 73.1978998692023,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2003",
+    "value": 73.8254592169717,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2002",
+    "value": 74.4459074334341,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2001",
+    "value": 75.0510637274857,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SP.RUR.TOTL.ZS",
+      "value": "Rural population (% of total population)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2000",
+    "value": 75.6327473080228,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  }
+]

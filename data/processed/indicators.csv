@@ -1,0 +1,9 @@
+indicator_code,metric_column,indicator_name,unit,category
+AG.YLD.CREL.KG,cereal_yield_kg_ha,Cereal yield,kg per hectare,Productivity
+AG.CON.FERT.ZS,fertilizer_kg_ha,Fertilizer consumption,kg per ha arable land,Input Intensity
+ER.H2O.FWAG.ZS,agri_water_share_pct,"Annual freshwater withdrawals, agriculture",% of total withdrawal,Water Use
+ER.H2O.FWST.ZS,water_stress_pct,Level of water stress (freshwater withdrawal / available),% of renewable water,Water Risk
+AG.LND.IRIG.AG.ZS,irrigated_land_pct,Agricultural irrigated land,% of agricultural land,Infrastructure
+NV.AGR.TOTL.ZS,agri_gdp_pct,"Agriculture, forestry, and fishing value added",% of GDP,Macroeconomics
+AG.LND.ARBL.ZS,arable_land_pct,Arable land,% of land area,Land Use
+SP.RUR.TOTL.ZS,rural_pop_pct,Rural population,% of total population,Demographics

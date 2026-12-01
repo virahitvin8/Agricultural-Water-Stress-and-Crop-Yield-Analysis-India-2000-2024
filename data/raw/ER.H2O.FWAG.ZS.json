@@ -1,0 +1,4002 @@
+[
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2024",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2023",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2022",
+    "value": 87.81711737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2021",
+    "value": 87.81711737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2020",
+    "value": 87.81711737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2019",
+    "value": 87.81711737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2018",
+    "value": 87.81711737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2017",
+    "value": 87.81711737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2016",
+    "value": 87.81711737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2015",
+    "value": 87.81711737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2014",
+    "value": 87.81711737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2013",
+    "value": 87.81711737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2012",
+    "value": 87.81711737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2011",
+    "value": 87.81711737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2010",
+    "value": 87.81711737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2009",
+    "value": 87.81711737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2008",
+    "value": 87.81711737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2007",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2006",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2005",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2004",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2003",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2002",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2001",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2000",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2024",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2023",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2022",
+    "value": 60.84191934,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2021",
+    "value": 61.3133264,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2020",
+    "value": 61.76558306,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2019",
+    "value": 63.07829181,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2018",
+    "value": 58.36090226,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2017",
+    "value": 60.03349574,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2016",
+    "value": 60.86563113,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2015",
+    "value": 54.0269665,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2014",
+    "value": 54.23650623,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2013",
+    "value": 55.83506224,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2012",
+    "value": 57.32160732,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2011",
+    "value": 58.70751589,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2010",
+    "value": 60.00267272,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2009",
+    "value": 58.89014723,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2008",
+    "value": 57.63732129,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2007",
+    "value": 56.21586894,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2006",
+    "value": 54.58928879,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2005",
+    "value": 55.19134199,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2004",
+    "value": 55.80010448,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2003",
+    "value": 56.41568902,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2002",
+    "value": 57.03821095,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2001",
+    "value": 57.66778821,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2000",
+    "value": 58.30454141,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2024",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2023",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2022",
+    "value": 62.14454059,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2021",
+    "value": 62.14454059,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2020",
+    "value": 62.14454059,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2019",
+    "value": 61.1555836,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2018",
+    "value": 61.39306791,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2017",
+    "value": 62.32253367,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2016",
+    "value": 62.38204033,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2015",
+    "value": 64.40394583,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2014",
+    "value": 64.5694259,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2013",
+    "value": 64.52674355,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2012",
+    "value": 64.31294547,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2011",
+    "value": 62.44162775,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2010",
+    "value": 62.50423585,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2009",
+    "value": 63.51074719,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2008",
+    "value": 63.28151986,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2007",
+    "value": 63.01417819,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2006",
+    "value": 64.25815503,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2005",
+    "value": 64.60577843,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2004",
+    "value": 65.44434483,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2003",
+    "value": 66.2855405,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2002",
+    "value": 67.12937781,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2001",
+    "value": 67.97586922,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2000",
+    "value": 68.82502728,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2024",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2023",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2022",
+    "value": 79.16129032,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2021",
+    "value": 79.16129032,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2020",
+    "value": 79.16129032,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2019",
+    "value": 79.16129032,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2018",
+    "value": 79.16129032,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2017",
+    "value": 79.16129032,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2016",
+    "value": 84.27118644,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2015",
+    "value": 84.37077131,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2014",
+    "value": 84.82993197,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2013",
+    "value": 85.06849315,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2012",
+    "value": 85.06224066,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2011",
+    "value": 84.99651082,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2010",
+    "value": 85.8974359,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2009",
+    "value": 85.94054265,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2008",
+    "value": 85.98474888,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2007",
+    "value": 86.03009722,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2006",
+    "value": 86.07663249,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2005",
+    "value": 86.12440191,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2004",
+    "value": 86.17345525,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2003",
+    "value": 86.22384497,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2002",
+    "value": 86.27562642,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2001",
+    "value": 86.32885809,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2000",
+    "value": 86.38360176,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2024",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2023",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2022",
+    "value": 85.2067285,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2021",
+    "value": 85.2067285,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2020",
+    "value": 85.2067285,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2019",
+    "value": 85.2067285,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2018",
+    "value": 85.2067285,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2017",
+    "value": 85.2067285,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2016",
+    "value": 85.2067285,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2015",
+    "value": 84.83197243,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2014",
+    "value": 84.45007584,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2013",
+    "value": 83.76425091,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2012",
+    "value": 83.03832576,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2011",
+    "value": 82.2686775,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2010",
+    "value": 81.45123322,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2009",
+    "value": 80.581398,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2008",
+    "value": 79.65396837,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2007",
+    "value": 78.66302823,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2006",
+    "value": 77.60182247,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2005",
+    "value": 76.46260279,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2004",
+    "value": 77.25967861,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2003",
+    "value": 78.16954546,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2002",
+    "value": 79.2179671,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2001",
+    "value": 80.43920065,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2000",
+    "value": 81.87981075,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2024",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2023",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2022",
+    "value": 90.40735874,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2021",
+    "value": 90.40735874,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2020",
+    "value": 90.40735874,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2019",
+    "value": 90.40735874,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2018",
+    "value": 90.40735874,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2017",
+    "value": 90.40735874,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2016",
+    "value": 90.40735874,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2015",
+    "value": 90.40735874,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2014",
+    "value": 90.40735874,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2013",
+    "value": 90.40735874,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2012",
+    "value": 90.40735874,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2011",
+    "value": 90.40735874,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2010",
+    "value": 90.40735874,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2009",
+    "value": 90.49521409,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2008",
+    "value": 90.58669002,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2007",
+    "value": 90.68201503,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2006",
+    "value": 90.7814373,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2005",
+    "value": 90.88522678,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2004",
+    "value": 90.99367768,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2003",
+    "value": 91.10711126,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2002",
+    "value": 91.22587897,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2001",
+    "value": 91.35036613,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2000",
+    "value": 91.48099607,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2024",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2023",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2022",
+    "value": 93.97656037,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2021",
+    "value": 93.97656037,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2020",
+    "value": 93.97656037,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2019",
+    "value": 93.97656037,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2018",
+    "value": 93.97656037,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2017",
+    "value": 93.97656037,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2016",
+    "value": 93.97656037,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2015",
+    "value": 93.97656037,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2014",
+    "value": 93.97656037,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2013",
+    "value": 93.97656037,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2012",
+    "value": 93.97656037,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2011",
+    "value": 93.97656037,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2010",
+    "value": 93.97656037,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2009",
+    "value": 93.97656037,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2008",
+    "value": 93.97656037,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2007",
+    "value": 94.08685257,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2006",
+    "value": 94.19898306,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2005",
+    "value": 94.31299816,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2004",
+    "value": 94.30776245,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2003",
+    "value": 94.302451,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2002",
+    "value": 94.29706216,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2001",
+    "value": 94.29159422,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2000",
+    "value": 94.28604543,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2024",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2023",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2022",
+    "value": 90.37448086,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2021",
+    "value": 90.37448086,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2020",
+    "value": 90.37448086,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2019",
+    "value": 90.37448086,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2018",
+    "value": 90.37448086,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2017",
+    "value": 90.37448086,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2016",
+    "value": 90.37448086,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2015",
+    "value": 90.37448086,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2014",
+    "value": 90.37448086,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2013",
+    "value": 90.37448086,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2012",
+    "value": 90.37448086,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2011",
+    "value": 90.37448086,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2010",
+    "value": 90.37448086,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2009",
+    "value": 90.37448086,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2008",
+    "value": 90.37448086,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2007",
+    "value": 90.37448086,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2006",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2005",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2004",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2003",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2002",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2001",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2000",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2024",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2023",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2022",
+    "value": 39.65878143,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2021",
+    "value": 39.65878143,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2020",
+    "value": 39.65878143,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2019",
+    "value": 39.65878143,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2018",
+    "value": 39.65878143,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2017",
+    "value": 39.65878143,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2016",
+    "value": 39.65878143,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2015",
+    "value": 39.65878143,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2014",
+    "value": 38.8863109,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2013",
+    "value": 38.14153339,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2012",
+    "value": 37.42298591,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2011",
+    "value": 36.72930677,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2010",
+    "value": 36.05922692,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2009",
+    "value": 35.62360268,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2008",
+    "value": 35.21391358,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2007",
+    "value": 34.82791048,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2006",
+    "value": 34.46359698,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2005",
+    "value": 34.11919494,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2004",
+    "value": 34.32108962,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2003",
+    "value": 34.52343616,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2002",
+    "value": 34.72623609,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2001",
+    "value": 34.92949093,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2000",
+    "value": 35.13320222,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2024",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2023",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2022",
+    "value": 94.78239668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2021",
+    "value": 94.78239668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2020",
+    "value": 94.78239668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2019",
+    "value": 94.78239668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2018",
+    "value": 94.78239668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2017",
+    "value": 94.78239668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2016",
+    "value": 94.78239668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2015",
+    "value": 94.78239668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2014",
+    "value": 94.78239668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2013",
+    "value": 94.78239668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2012",
+    "value": 94.78239668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2011",
+    "value": 94.78239668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2010",
+    "value": 94.78239668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2009",
+    "value": 94.78239668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2008",
+    "value": 94.78239668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2007",
+    "value": 94.78239668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2006",
+    "value": 94.78239668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2005",
+    "value": 94.78239668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2004",
+    "value": 94.6406157,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2003",
+    "value": 94.49140147,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2002",
+    "value": 94.33415371,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2001",
+    "value": 94.16820567,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "ER.H2O.FWAG.ZS",
+      "value": "Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2000",
+    "value": 93.99281477,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  }
+]

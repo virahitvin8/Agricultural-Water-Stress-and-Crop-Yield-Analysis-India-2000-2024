@@ -1,0 +1,4002 @@
+[
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2024",
+    "value": 5408,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2023",
+    "value": 5320.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2022",
+    "value": 5089.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2021",
+    "value": 4964.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2020",
+    "value": 4885.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2019",
+    "value": 4855.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2018",
+    "value": 4778.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2017",
+    "value": 4684.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2016",
+    "value": 4624,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2015",
+    "value": 4588.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2014",
+    "value": 4558.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2013",
+    "value": 4492.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2012",
+    "value": 4396.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2011",
+    "value": 4367.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2010",
+    "value": 4262.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2009",
+    "value": 4126.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2008",
+    "value": 4154.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2007",
+    "value": 3783.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2006",
+    "value": 3710.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2005",
+    "value": 3663.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2004",
+    "value": 3439.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2003",
+    "value": 3479.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2002",
+    "value": 3374,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2001",
+    "value": 3352.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BD",
+      "value": "Bangladesh"
+    },
+    "countryiso3code": "BGD",
+    "date": "2000",
+    "value": 3302.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2024",
+    "value": 5002.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2023",
+    "value": 5336.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2022",
+    "value": 4907.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2021",
+    "value": 4479,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2020",
+    "value": 5255.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2019",
+    "value": 5321.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2018",
+    "value": 4806.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2017",
+    "value": 5209.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2016",
+    "value": 4181.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2015",
+    "value": 5000.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2014",
+    "value": 4640.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2013",
+    "value": 4826.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2012",
+    "value": 4584.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2011",
+    "value": 4037.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2010",
+    "value": 4040.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2009",
+    "value": 3532.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2008",
+    "value": 3831.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2007",
+    "value": 3553.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2006",
+    "value": 3210.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2005",
+    "value": 2882.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2004",
+    "value": 3131.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2003",
+    "value": 3385.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2002",
+    "value": 2844.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2001",
+    "value": 3147.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "BR",
+      "value": "Brazil"
+    },
+    "countryiso3code": "BRA",
+    "date": "2000",
+    "value": 2643.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2024",
+    "value": 6494.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2023",
+    "value": 6424.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2022",
+    "value": 6386,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2021",
+    "value": 6323.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2020",
+    "value": 6298.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2019",
+    "value": 6278.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2018",
+    "value": 6126.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2017",
+    "value": 6110.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2016",
+    "value": 6016.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2015",
+    "value": 5985,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2014",
+    "value": 5898,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2013",
+    "value": 5897.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2012",
+    "value": 5828.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2011",
+    "value": 5711.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2010",
+    "value": 5528.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2009",
+    "value": 5448.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2008",
+    "value": 5549.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2007",
+    "value": 5319.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2006",
+    "value": 5313.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2005",
+    "value": 5224.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2004",
+    "value": 5186.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2003",
+    "value": 4871.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2002",
+    "value": 4869.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2001",
+    "value": 4800.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2000",
+    "value": 4752.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2024",
+    "value": 7360.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2023",
+    "value": 7356.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2022",
+    "value": 7077.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2021",
+    "value": 7335.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2020",
+    "value": 7164.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2019",
+    "value": 6043.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2018",
+    "value": 6776,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2017",
+    "value": 7400.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2016",
+    "value": 7251.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2015",
+    "value": 7117.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2014",
+    "value": 7085,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2013",
+    "value": 7285.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2012",
+    "value": 7269,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2011",
+    "value": 7246.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2010",
+    "value": 6504.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2009",
+    "value": 7158.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2008",
+    "value": 7452.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2007",
+    "value": 7418.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2006",
+    "value": 7500.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2005",
+    "value": 7536.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2004",
+    "value": 7556.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2003",
+    "value": 7515.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2002",
+    "value": 7445.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2001",
+    "value": 7099.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2000",
+    "value": 7280.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2024",
+    "value": 5421.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2023",
+    "value": 5418.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2022",
+    "value": 5392.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2021",
+    "value": 5324.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2020",
+    "value": 5200.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2019",
+    "value": 5351.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2018",
+    "value": 5227.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2017",
+    "value": 5138.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2016",
+    "value": 5158.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2015",
+    "value": 5313.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2014",
+    "value": 5099.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2013",
+    "value": 5087,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2012",
+    "value": 5086.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2011",
+    "value": 4891.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2010",
+    "value": 4872.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2009",
+    "value": 4808.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2008",
+    "value": 4703,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2007",
+    "value": 4413.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2006",
+    "value": 4365.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2005",
+    "value": 4311.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2004",
+    "value": 4274.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2003",
+    "value": 4248.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2002",
+    "value": 4169.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2001",
+    "value": 4044.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "ID",
+      "value": "Indonesia"
+    },
+    "countryiso3code": "IDN",
+    "date": "2000",
+    "value": 4026.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2024",
+    "value": 3632.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2023",
+    "value": 3602,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2022",
+    "value": 3564,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2021",
+    "value": 3527.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2020",
+    "value": 3391,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2019",
+    "value": 3394.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2018",
+    "value": 3301.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2017",
+    "value": 3127.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2016",
+    "value": 3012.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2015",
+    "value": 2852.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2014",
+    "value": 2990.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2013",
+    "value": 2969.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2012",
+    "value": 2998.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2011",
+    "value": 2885.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2010",
+    "value": 2666.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2009",
+    "value": 2563.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2008",
+    "value": 2644,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2007",
+    "value": 2581.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2006",
+    "value": 2449.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2005",
+    "value": 2399.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2004",
+    "value": 2336.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2003",
+    "value": 2386.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2002",
+    "value": 2225.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2001",
+    "value": 2425.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "IN",
+      "value": "India"
+    },
+    "countryiso3code": "IND",
+    "date": "2000",
+    "value": 2287,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2024",
+    "value": 3620.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2023",
+    "value": 3625.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2022",
+    "value": 3463,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2021",
+    "value": 3489.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2020",
+    "value": 3353.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2019",
+    "value": 3160.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2018",
+    "value": 3149,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2017",
+    "value": 3180.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2016",
+    "value": 3020.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2015",
+    "value": 2942.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2014",
+    "value": 3001.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2013",
+    "value": 3001.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2012",
+    "value": 2862.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2011",
+    "value": 2953.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2010",
+    "value": 2611,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2009",
+    "value": 2789.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2008",
+    "value": 2653.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2007",
+    "value": 2743.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2006",
+    "value": 2554,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2005",
+    "value": 2615.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2004",
+    "value": 2430.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2003",
+    "value": 2320.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2002",
+    "value": 2260.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2001",
+    "value": 2230.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "PK",
+      "value": "Pakistan"
+    },
+    "countryiso3code": "PAK",
+    "date": "2000",
+    "value": 2404.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2024",
+    "value": 3084.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2023",
+    "value": 3087.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2022",
+    "value": 3087.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2021",
+    "value": 3039.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2020",
+    "value": 2994.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2019",
+    "value": 3092.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2018",
+    "value": 3170.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2017",
+    "value": 3128.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2016",
+    "value": 2983.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2015",
+    "value": 3014.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2014",
+    "value": 3146,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2013",
+    "value": 3254.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2012",
+    "value": 3280,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2011",
+    "value": 3182.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2010",
+    "value": 2996.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2009",
+    "value": 3057.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2008",
+    "value": 3078.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2007",
+    "value": 3032.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2006",
+    "value": 3011.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2005",
+    "value": 3018.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2004",
+    "value": 2976.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2003",
+    "value": 2999.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2002",
+    "value": 2973.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2001",
+    "value": 2883.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2000",
+    "value": 2680.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2024",
+    "value": 8413.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2023",
+    "value": 8330,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2022",
+    "value": 8065.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2021",
+    "value": 8246.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2020",
+    "value": 8144.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2019",
+    "value": 8005.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2018",
+    "value": 8196,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2017",
+    "value": 8281.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2016",
+    "value": 8614.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2015",
+    "value": 7430.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2014",
+    "value": 7638.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2013",
+    "value": 7300.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2012",
+    "value": 5911.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2011",
+    "value": 6803.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2010",
+    "value": 6978.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2009",
+    "value": 7226.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2008",
+    "value": 6598.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2007",
+    "value": 6704.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2006",
+    "value": 6400.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2005",
+    "value": 6450.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2004",
+    "value": 6851.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2003",
+    "value": 6023.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2002",
+    "value": 5546.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2001",
+    "value": 5891.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "US",
+      "value": "United States"
+    },
+    "countryiso3code": "USA",
+    "date": "2000",
+    "value": 5854.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2024",
+    "value": 6037.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2023",
+    "value": 5995.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2022",
+    "value": 5903.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2021",
+    "value": 5947.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2020",
+    "value": 5797.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2019",
+    "value": 5715.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2018",
+    "value": 5685.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2017",
+    "value": 5434.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2016",
+    "value": 5441,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2015",
+    "value": 5601.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2014",
+    "value": 5577.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2013",
+    "value": 5425.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2012",
+    "value": 5462,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2011",
+    "value": 5381.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2010",
+    "value": 5177.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2009",
+    "value": 5080.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2008",
+    "value": 4897.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2007",
+    "value": 4846.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2006",
+    "value": 4749.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2005",
+    "value": 4726.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2004",
+    "value": 4690.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2003",
+    "value": 4506.7,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2002",
+    "value": 4440.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2001",
+    "value": 4167.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "AG.YLD.CREL.KG",
+      "value": "Cereal yield (kg per hectare)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2000",
+    "value": 4112.4,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  }
+]

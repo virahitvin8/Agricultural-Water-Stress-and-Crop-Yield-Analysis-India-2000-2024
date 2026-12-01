@@ -1,0 +1,11 @@
+country_code,country_name,region,income_group,agro_climate_zone
+IND,India,South Asia,Lower middle income,Tropical / Subtropical Monsoon
+CHN,China,East Asia & Pacific,Upper middle income,Temperate / Subtropical
+BRA,Brazil,Latin America & Caribbean,Upper middle income,Tropical / Savanna
+USA,United States,North America,High income,Temperate / Continental
+IDN,Indonesia,East Asia & Pacific,Upper middle income,Equatorial / Monsoon
+PAK,Pakistan,South Asia,Lower middle income,Arid / Semi-Arid Indus
+BGD,Bangladesh,South Asia,Lower middle income,Subtropical Deltaic Monsoon
+VNM,Viet Nam,East Asia & Pacific,Lower middle income,Tropical Monsoon
+THA,Thailand,East Asia & Pacific,Upper middle income,Tropical Monsoon
+EGY,"Egypt, Arab Rep.",Middle East & North Africa,Lower middle income,Hyper-Arid Irrigated
